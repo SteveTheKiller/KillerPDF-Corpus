@@ -1,0 +1,18 @@
+{
+  "pdfbox/pdfbox/src/test/resources/org/apache/pdfbox/encryption/AESkeylength128.pdf": {
+    "KeyStorePath": "../sources/pdfbox/pdfbox/src/test/resources/org/apache/pdfbox/encryption/PDFBOX-4421-keystore.pfx",
+    "Password": "w!z%C*F-JaNdRgUk"
+  },
+  "pdfbox/pdfbox/src/test/resources/org/apache/pdfbox/encryption/AESkeylength256.pdf": {
+    "KeyStorePath": "../sources/pdfbox/pdfbox/src/test/resources/org/apache/pdfbox/encryption/PDFBOX-4421-keystore.pfx",
+    "Password": "w!z%C*F-JaNdRgUk"
+  },
+  "pdfbox/pdfbox/src/test/resources/org/apache/pdfbox/encryption/AES128ExposedMeta.pdf": {
+    "KeyStorePath": "../sources/pdfbox/pdfbox/src/test/resources/org/apache/pdfbox/encryption/PDFBOX-5249.p12",
+    "Password": ""
+  },
+  "pdfbox/pdfbox/src/test/resources/org/apache/pdfbox/encryption/AES256ExposedMeta.pdf": {
+    "KeyStorePath": "../sources/pdfbox/pdfbox/src/test/resources/org/apache/pdfbox/encryption/PDFBOX-5249.p12",
+    "Password": ""
+  }
+}

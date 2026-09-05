@@ -14,6 +14,12 @@ in the release manifest.
 
 The initial import contains 2,907 unique PDFs from this source.
 
+Published test credentials for encrypted fixtures are recorded by exact corpus path in
+[`manifests/v1.8.1-passwords.json`](manifests/v1.8.1-passwords.json) and
+[`manifests/v1.8.1-certificates.json`](manifests/v1.8.1-certificates.json). A `null`
+password entry records that usable credentials are unavailable. The certificate manifest
+uses only private-key files and passwords distributed by the pinned upstream project.
+
 ## qpdf
 
 - Project: https://github.com/qpdf/qpdf

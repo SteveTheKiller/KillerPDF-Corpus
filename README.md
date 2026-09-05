@@ -26,6 +26,12 @@ The collection is still growing but it currently has:
 Files are added only when their source and redistribution terms are clear.<br>
 Each file is tracked by its SHA-256 hash so test results can be repeated against the exact same input.
 
+### Encrypted test files
+
+The regression collection includes PDFs protected with credentials published by their upstream test projects. [`manifests/v1.8.1-passwords.json`](manifests/v1.8.1-passwords.json) maps exact corpus paths to published password candidates. [`manifests/v1.8.1-certificates.json`](manifests/v1.8.1-certificates.json) maps the PDFBox public-key fixtures to their included test key stores and published passwords. A `null` password entry means the source does not publish usable credentials or the file requires certificate material that is not included. These manifests contain test credentials only and must never be used for private documents or real secrets.
+
+Tools should pass credentials without placing them on a process command line. The manifest can be regenerated from the pinned source metadata with [`scripts/update_password_manifest.ps1`](scripts/update_password_manifest.ps1).
+
 ## Developer quick start
 
 The guided benchmark runner requires Windows PowerShell 5.1 or PowerShell 7 and an internet connection for anything it needs to download. Download [`benchmark_corpus.ps1`](scripts/benchmark_corpus.ps1), open PowerShell in the folder containing it, and run:
