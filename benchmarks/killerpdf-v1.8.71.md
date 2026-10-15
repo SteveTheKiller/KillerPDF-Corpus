@@ -35,7 +35,7 @@ All paired warmup and measured logs agree on their per-file outcomes and diagnos
 - Runner: KillerPDF's `validation/Benchmark-Versions.ps1`, using the same existing input collections for both versions.
 - One warmup and five measured passes per normal collection and version, with run order alternated.
 - All 80 damaged inputs tested individually with a 30-second timeout.
-- Per-file logs are retained at `C:\Users\steve\kp-bench-render\release-1.8.80-vs-1.8.71-alternating-20261004`.
+- Per-file logs are retained at `C:\Users\steve\scratch\kp-bench-render\release-1.8.80-vs-1.8.71-alternating-20261004`.
 
 The [run data](killerpdf-v1.8.71/benchmark-runs.csv) and [summary](killerpdf-v1.8.71/benchmark-summary.csv) contain this version's measurements. Total inputs and successful saves have separate count and throughput columns.
 

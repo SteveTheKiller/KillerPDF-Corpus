@@ -41,8 +41,8 @@ These timings come from separate release sessions. The 1.8.3 record used a frame
 - One warmup and five measured passes per normal collection, run sequentially.
 - All 80 damaged inputs tested individually with a 30-second timeout.
 - No other builds or test jobs ran during measured passes.
-- Full per-file logs remain outside the application repository at `C:\Users\steve\kp-bench-render\legacy-corpus-work\baseline-v1.8.4-20260907`.
-- Extracted release payload remains outside the application repository at `C:\Users\steve\kp-bench-render\legacy-corpus-work\release-1.8.4-payload-20260907`.
+- Full per-file logs remain outside the application repository at `C:\Users\steve\scratch\kp-bench-render\legacy-corpus-work\baseline-v1.8.4-20260907`.
+- Extracted release payload remains outside the application repository at `C:\Users\steve\scratch\kp-bench-render\legacy-corpus-work\release-1.8.4-payload-20260907`.
 
 The committed [run data](killerpdf-v1.8.4/benchmark-runs.csv) and [summary](killerpdf-v1.8.4/benchmark-summary.csv) preserve the release-level measurements. The comparison baseline is [KillerPDF 1.8.3](killerpdf-v1.8.3.md).
 
