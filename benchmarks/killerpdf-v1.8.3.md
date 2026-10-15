@@ -55,8 +55,8 @@ KillerPDF 1.8.3 performs more successful saves. These figures compare the same i
 - One warmup and five measured passes per normal collection, run sequentially.
 - All 80 damaged inputs tested individually with a 30-second timeout.
 - No other builds or test jobs ran during measured passes.
-- Full per-file logs remain at `C:\Users\steve\code\KillerPDF-Corpus-Work\baseline-v1.8.3-20260902`.
-- Candidate payload remains at `C:\Users\steve\code\KillerPDF-Corpus-Work\candidate-1.8.3-20260902`.
+- Full per-file logs remain at `C:\Users\steve\kp-bench-render\legacy-corpus-work\baseline-v1.8.3-20260902`.
+- Candidate payload remains at `C:\Users\steve\kp-bench-render\legacy-corpus-work\candidate-1.8.3-20260902`.
 
 The committed [run data](killerpdf-v1.8.3/benchmark-runs.csv) and [summary](killerpdf-v1.8.3/benchmark-summary.csv) preserve the measurements. The comparison baseline is `KillerPDF-Corpus/benchmarks/killerpdf-v1.8.2`.
 
