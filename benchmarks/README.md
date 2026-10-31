@@ -4,6 +4,9 @@ This is the central index for completed KillerPDF benchmark reports and their me
 
 | Version | Test date | Workload | Report |
 | --- | --- | --- | --- |
+| 1.9.1 | 2026-10-31 | Released build, full corpus, five measured passes | [Report and CSVs](killerpdf-v1.9.1.md) |
+| 1.9.0 | 2026-10-13, 15, 28 | Development, follow-up and frozen candidate results; includes 1.8.91 baseline | [Report and CSVs](killerpdf-v1.9.0.md) |
+| 1.8.90 | 2026-10-13 | Full corpus and separate same-session timing check | [Report and CSVs](killerpdf-v1.8.90.md) |
 | 1.8.80 | 2026-10-04 | Full corpus, alternating with 1.8.71 | [Report and CSVs](killerpdf-v1.8.80.md) |
 | 1.8.71 | 2026-10-04 | Full corpus, alternating with 1.8.80 | [Report and CSVs](killerpdf-v1.8.71.md) |
 | 1.8.70 | 2026-09-24 | Full corpus | [Report and CSVs](killerpdf-v1.8.70.md) |
@@ -17,6 +20,6 @@ The full gate contains 46,944 normal inputs and 80 damaged inputs. Separate hist
 
 1.8.71 and 1.8.80 were measured together with alternating run order. Older report timings came from separate sessions. Compare the recorded method and build before interpreting timing differences.
 
-Reports for 1.8.3, 1.8.4, 1.8.6, and 1.8.70 were previously stored in the application repository. They are collected here with their original measurements and test dates. The old application copies remain as historical snapshots so existing links and Git history still work.
+Reports for 1.8.3, 1.8.4, 1.8.6, 1.8.70, 1.8.90, and 1.9.0 were previously stored in the application repository. They are collected here with their original measurements and test dates. The old application copies remain as historical snapshots so existing links and Git history still work.
 
 The [baselines directory](../baselines/) contains original-input checks and the earliest reference data. New application benchmark results belong here in `benchmarks/`.

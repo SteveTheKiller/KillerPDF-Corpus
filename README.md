@@ -110,6 +110,10 @@ Run `Get-Help .\benchmark_corpus.ps1 -Detailed` for every available option.
 
 [Browse the complete benchmark history](benchmarks/README.md).
 
+- [KillerPDF v1.9.1](benchmarks/killerpdf-v1.9.1.md): published release, five measured passes, and all 80 damaged inputs. Saved 41,505 normal inputs, 541 more than the previous 1.9.0 record.
+
+- [KillerPDF v1.9.0](benchmarks/killerpdf-v1.9.0.md): original, follow-up, and frozen candidate measurements, including the 1.8.91 comparison.
+- [KillerPDF v1.8.90](benchmarks/killerpdf-v1.8.90.md): full corpus results and a separate timing comparison with 1.8.80.
 - [KillerPDF v1.8.80](benchmarks/killerpdf-v1.8.80.md): five measured passes alternating with 1.8.71, including report and CSVs.
 - [KillerPDF v1.8.71](benchmarks/killerpdf-v1.8.71.md): the same session's baseline, with its own report and CSVs.
 - [Earlier versions](benchmarks/README.md): 1.8.70, 1.8.6, 1.8.4, 1.8.3, 1.8.2, and 1.8.1.
