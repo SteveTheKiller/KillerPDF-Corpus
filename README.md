@@ -110,6 +110,8 @@ Run `Get-Help .\benchmark_corpus.ps1 -Detailed` for every available option.
 
 [Browse the complete benchmark history](benchmarks/README.md).
 
+- [KillerPDF v1.9.3](benchmarks/killerpdf-v1.9.3.md): release candidate alternating with 1.9.2, full corpus plus render timing. Same outcome as 1.9.2 on every input, with speed and memory inside 1.9.2's range.
+- [KillerPDF v1.9.2](benchmarks/killerpdf-v1.9.2.md): tag build measured alongside 1.9.3. Saved 41,505 normal inputs, as 1.9.1 did; 38 encrypted stress files are now refused instead of failing.
 - [KillerPDF v1.9.1](benchmarks/killerpdf-v1.9.1.md): published release, five measured passes, and all 80 damaged inputs. Saved 41,505 normal inputs, 541 more than the previous 1.9.0 record.
 
 - [KillerPDF v1.9.0](benchmarks/killerpdf-v1.9.0.md): original, follow-up, and frozen candidate measurements, including the 1.8.91 comparison.

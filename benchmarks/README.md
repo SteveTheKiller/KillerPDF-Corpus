@@ -4,6 +4,8 @@ This is the central index for completed KillerPDF benchmark reports and their me
 
 | Version | Test date | Workload | Report |
 | --- | --- | --- | --- |
+| 1.9.3 | 2026-11-13 | Release candidate, full corpus and render sets, alternating with 1.9.2 | [Report and CSVs](killerpdf-v1.9.3.md) |
+| 1.9.2 | 2026-11-13 | Tag build, full corpus and render sets, alternating with 1.9.3 | [Report and CSVs](killerpdf-v1.9.2.md) |
 | 1.9.1 | 2026-10-31 | Released build, full corpus, five measured passes | [Report and CSVs](killerpdf-v1.9.1.md) |
 | 1.9.0 | 2026-10-13, 15, 28 | Development, follow-up and frozen candidate results; includes 1.8.91 baseline | [Report and CSVs](killerpdf-v1.9.0.md) |
 | 1.8.90 | 2026-10-13 | Full corpus and separate same-session timing check | [Report and CSVs](killerpdf-v1.8.90.md) |
