@@ -2,7 +2,7 @@
 
 Test date: 2026-11-13
 
-The KillerPDF 1.9.3 release candidate saved 41,505 of the 46,944 inputs in the three normal collections, with every input giving exactly the same outcome as 1.9.2 in the same session. A separate gate tested all 80 damaged inputs and recorded 0 crashes and 0 timeouts, also identical to 1.9.2 file for file. Opening, saving and rendering speed and memory are within 1.9.2's measured range.
+The KillerPDF 1.9.3 release candidate saved 41,505 of the 46,944 inputs in the three normal collections, with every input giving exactly the same outcome as 1.9.2 in the same session. A separate gate tested all 80 damaged inputs and recorded 0 crashes and 0 timeouts, also identical to 1.9.2 file for file. Opening, saving and rendering times are within 1.9.2's measured range. Memory is level: render peaks are within 1.9.2's range, and resave peaks are within about 1 MB of it.
 
 ## Results
 
@@ -15,7 +15,7 @@ Counts are per pass, not the sum of repeated passes. Every pass returned the sam
 | Private stress | 29,599 | 25,628 | 2,712 | 1,259 | 515.196 | 512.311 to 518.081 | 523.356 | 516.442 to 530.269 |
 | Damaged-file safety | 80 | 0 | 78 | 2 | Separate timeout gate | | | |
 
-Peak working set matched 1.9.2: about 706 MB on regression and standards and about 1,164 MB on stress, against 1,170 MB. The regression median is 1.8% above 1.9.2's and inside its range; one 1.9.3 pass at 252 s sat beside passes of 221 and 222 s. In an earlier same-day session on a prior candidate the two were level.
+Peak working set on regression was 706.1 to 706.5 MB against 1.9.2's 705.1 to 705.6 MB, about 1 MB (0.1%) more; standards was level at about 708 MB, and stress was lower at about 1,164 MB against 1,170 MB. Render peaks were inside 1.9.2's per-pass range on all three sets. The regression median is 1.8% above 1.9.2's and inside its range; one 1.9.3 pass at 252 s sat beside passes of 221 and 222 s. In an earlier same-day session on a prior candidate the two were level.
 
 ## Rendering
 
