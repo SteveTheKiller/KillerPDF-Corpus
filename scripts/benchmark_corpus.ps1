@@ -13,15 +13,15 @@ writes detailed CSV results.
 powershell -ExecutionPolicy Bypass -File .\benchmark_corpus.ps1
 
 .EXAMPLE
-.\benchmark_corpus.ps1 -Tools killerpdf,qpdf -Collections regression,standards -Runs 5
+.\benchmark_corpus.ps1 -Tools killerpdf,qpdf -Collections regression,standards -Runs 3
 
 .EXAMPLE
-.\benchmark_corpus.ps1 -Tools qpdf -Collections stress -Runs 5 `
+.\benchmark_corpus.ps1 -Tools qpdf -Collections stress -Runs 3 `
     -PrivateStressDirectory C:\corpus\stress
 
 .EXAMPLE
 .\benchmark_corpus.ps1 -Tools custom -AdapterFile .\my-tool.json `
-    -Collections regression -Runs 5
+    -Collections regression -Runs 3
 #>
 [CmdletBinding()]
 param(
@@ -493,11 +493,11 @@ function Read-BenchmarkChoices {
     if ($Runs -eq 0 -and @($script:selectedCollections | Where-Object { $_ -ne 'fuzz' }).Count -gt 0) {
         do {
             Write-Host '  Press Esc to return to the collection menu.' -ForegroundColor DarkGray
-            $answer = Read-KeyLine '  How many measured runs? [5]: '
+            $answer = Read-KeyLine '  How many measured runs? [3]: '
             if ($null -eq $answer) { return 'Back' }
             $answer = $answer.Trim()
             if ([string]::IsNullOrWhiteSpace($answer)) {
-                $script:measuredRuns = 5
+                $script:measuredRuns = 3
             }
             else {
                 $parsed = 0

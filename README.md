@@ -44,7 +44,7 @@ The runner guides you through four decisions:
 
 1. **Tool:** Test KillerPDF, qpdf, both built-in tools, or another command-line PDF tool.
 2. **Collections:** Select general regression files, standards files, malformed security files, or every public collection.
-3. **Runs:** Choose how many measured passes to perform. Five is the recommended comparison baseline.
+3. **Runs:** Choose how many measured passes to perform. Three is the recommended comparison baseline.
 4. **Tool setup:** If a built-in tool was not found, locate its executable or allow the runner to download and verify it.
 
 KillerPDF is checked in its standard Windows install locations. qpdf is checked on `PATH`, in the runner's own tool cache, or at the path supplied with `-QpdfExe`. If qpdf is not found automatically, the guided runner offers to locate an existing `qpdf.exe` or download the latest official Windows build.

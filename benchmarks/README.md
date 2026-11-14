@@ -22,6 +22,8 @@ The full gate contains 46,944 normal inputs and 80 damaged inputs. Separate hist
 
 The test machine got a faster processor in November 2026. Reports up to and including 1.9.1 ran on an AMD Ryzen 5 3600 (6 cores, 12 threads); reports from 1.9.2 on run on an AMD Ryzen 7 5700X (8 cores, 16 threads). Timings from before and after the upgrade are not comparable: a release looks faster across that line because the computer is. Saved, skipped and failed counts still compare, and each report's own same-session pairs are the fair speed comparison.
 
+The method changed with the processor. Through 1.9.1, each collection got one warmup and five measured passes. From the 1.9.2 and 1.9.3 reports on, outcomes come from one pass per build, since every pass gives the same per-file result, and timing comes from three measured passes, alternating between the builds being compared, after the same single warmup.
+
 Reports for 1.8.3, 1.8.4, 1.8.6, 1.8.70, 1.8.90, and 1.9.0 were previously stored in the application repository. They are collected here with their original measurements and test dates. The old application copies remain as historical snapshots so existing links and Git history still work.
 
 The [baselines directory](../baselines/) contains original-input checks and the earliest reference data. New application benchmark results belong here in `benchmarks/`.
