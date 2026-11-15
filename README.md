@@ -49,7 +49,7 @@ The runner guides you through four decisions:
 
 KillerPDF is checked in its standard Windows install locations. qpdf is checked on `PATH`, in the runner's own tool cache, or at the path supplied with `-QpdfExe`. If qpdf is not found automatically, the guided runner offers to locate an existing `qpdf.exe` or download the latest official Windows build.
 
-The runner downloads and verifies the selected corpus collections, performs a warmup followed by the requested measured runs, isolates malformed files behind a timeout, checks that outcome counts remain consistent, and writes detailed and summary CSV files. Downloads use temporary `.partial` files. Press Esc during a download or benchmark to cancel cleanly and return to the main menu. Press Esc again from the main menu to quit.
+The runner downloads and verifies the selected corpus collections, performs the requested measured runs with no warmup, isolates malformed files behind a timeout, checks that outcome counts remain consistent, and writes detailed and summary CSV files. Downloads use temporary `.partial` files. Press Esc during a download or benchmark to cancel cleanly and return to the main menu. Press Esc again from the main menu to quit.
 
 ### Test another PDF tool
 

@@ -6,7 +6,7 @@ Runs a guided benchmark against The KillerPDF Corpus.
 Asks which supported PDF tools and public collections to test, then asks how
 many measured runs to perform. The script finds or downloads the selected
 tools, downloads and verifies the selected corpus collections,
-performs warmup and measured passes, runs malformed inputs with a timeout, and
+performs the measured passes with no warmup, runs malformed inputs with a timeout, and
 writes detailed CSV results.
 
 .EXAMPLE
@@ -1406,9 +1406,6 @@ $allRuns = [System.Collections.Generic.List[object]]::new()
 if ($script:selectedTools -contains 'killerpdf' -and $collections.Count -gt 0) {
     Write-Heading 'Running the KillerPDF adapter'
     foreach ($collection in $collections) {
-        $allRuns.Add((Invoke-CollectionRun -Collection $collection.Name `
-            -InputDirectory $collection.Path -Number 0 -Measured $false `
-            -TotalPasses $script:measuredRuns))
         for ($run = 1; $run -le $script:measuredRuns; $run++) {
             $allRuns.Add((Invoke-CollectionRun -Collection $collection.Name `
                 -InputDirectory $collection.Path -Number $run -Measured $true `
@@ -1466,12 +1463,6 @@ $qpdfSummaryPath = Join-Path $resultRoot 'qpdf-benchmark-summary.csv'
 if ($script:selectedTools -contains 'qpdf') {
     Write-Heading 'Running the qpdf adapter'
     foreach ($collection in $collections) {
-        $qpdfRecord = Invoke-QpdfCollectionRun -Collection $collection.Name `
-            -InputDirectory $collection.Path -Number 0 -Measured $false `
-            -TotalPasses $script:measuredRuns `
-            -TimeoutMilliseconds ($FuzzTimeoutSeconds * 1000)
-        $qpdfRuns.Add($qpdfRecord)
-        $qpdfRuns | Export-Csv -LiteralPath $qpdfRunsPath -NoTypeInformation
         for ($run = 1; $run -le $script:measuredRuns; $run++) {
             $qpdfRecord = Invoke-QpdfCollectionRun -Collection $collection.Name `
                 -InputDirectory $collection.Path -Number $run -Measured $true `
@@ -1502,10 +1493,6 @@ $customSummaryPath = Join-Path $resultRoot "$($script:customAdapter.id)-benchmar
 if ($script:selectedTools -contains 'custom') {
     Write-Heading "Running the $($script:customAdapter.name) adapter"
     foreach ($collection in $collections) {
-        $customRecord = Invoke-CustomAdapterCollectionRun -Collection $collection.Name `
-            -InputDirectory $collection.Path -Number 0 -Measured $false
-        $customRuns.Add($customRecord)
-        $customRuns | Export-Csv -LiteralPath $customRunsPath -NoTypeInformation
         for ($run = 1; $run -le $script:measuredRuns; $run++) {
             $customRecord = Invoke-CustomAdapterCollectionRun -Collection $collection.Name `
                 -InputDirectory $collection.Path -Number $run -Measured $true
