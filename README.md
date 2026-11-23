@@ -110,6 +110,9 @@ Run `Get-Help .\benchmark_corpus.ps1 -Detailed` for every available option.
 
 [Browse the complete benchmark history](benchmarks/README.md).
 
+- [KillerPDF v1.9.6](benchmarks/killerpdf-v1.9.6.md): release candidate alternating with 1.9.5, full corpus plus render timing. Same outcome as 1.9.5 on every input and identical pixels on every image, with tiled JPEG 2000 render memory down from 363 MB to 136 MB.
+- [KillerPDF v1.9.5](benchmarks/killerpdf-v1.9.5.md): tag build measured with 1.9.3 and 1.9.4. Same outcome as 1.9.3 on every input; render memory rose on one JPEG 2000 file with the new OpenJPEG decoder.
+- [KillerPDF v1.9.4](benchmarks/killerpdf-v1.9.4.md): tag build measured with 1.9.3 and 1.9.5. Same outcome as 1.9.3 on every input, with identical pixels on every image.
 - [KillerPDF v1.9.3](benchmarks/killerpdf-v1.9.3.md): release candidate alternating with 1.9.2, full corpus plus render timing. Same outcome as 1.9.2 on every input, with speed and memory inside 1.9.2's range.
 - [KillerPDF v1.9.2](benchmarks/killerpdf-v1.9.2.md): tag build measured alongside 1.9.3. Saved 41,505 normal inputs, as 1.9.1 did; 38 encrypted stress files are now refused instead of failing.
 - [KillerPDF v1.9.1](benchmarks/killerpdf-v1.9.1.md): published release, five measured passes, and all 80 damaged inputs. Saved 41,505 normal inputs, 541 more than the previous 1.9.0 record.
