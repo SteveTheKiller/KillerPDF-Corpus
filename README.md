@@ -110,6 +110,8 @@ Run `Get-Help .\benchmark_corpus.ps1 -Detailed` for every available option.
 
 [Browse the complete benchmark history](benchmarks/README.md).
 
+- [KillerPDF v1.9.9](benchmarks/killerpdf-v1.9.9.md): release candidate alternating with 1.9.8, full corpus plus render timing. Same outcome as 1.9.8 on every input and identical pixels on every image; a recheck put Broad render time inside 1.9.8's range.
+- [KillerPDF v1.9.8](benchmarks/killerpdf-v1.9.8.md): release candidate alternating with 1.9.7, full corpus plus render timing. Same outcome as 1.9.7 on every input and identical pixels on every image.
 - [KillerPDF v1.9.7](benchmarks/killerpdf-v1.9.7.md): release candidate alternating with 1.9.6, full corpus plus render timing. Same outcome as 1.9.6 on every input; 6 of 817 images changed, all text drawn as fill plus a hairline outline, which now renders at its true weight.
 - [KillerPDF v1.9.6](benchmarks/killerpdf-v1.9.6.md): release candidate alternating with 1.9.5, full corpus plus render timing. Same outcome as 1.9.5 on every input and identical pixels on every image, with tiled JPEG 2000 render memory down from 363 MB to 136 MB.
 - [KillerPDF v1.9.5](benchmarks/killerpdf-v1.9.5.md): tag build measured with 1.9.3 and 1.9.4. Same outcome as 1.9.3 on every input; render memory rose on one JPEG 2000 file with the new OpenJPEG decoder.
