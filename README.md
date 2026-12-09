@@ -110,6 +110,7 @@ Run `Get-Help .\benchmark_corpus.ps1 -Detailed` for every available option.
 
 [Browse the complete benchmark history](benchmarks/README.md).
 
+- [KillerPDF v1.9.10](benchmarks/killerpdf-v1.9.10.md): release candidate alternating with 1.9.9, full corpus plus render timing. Same outcome as 1.9.9 on every input and identical pixels on every image; rechecks put Color render time, Shared render memory and stress memory inside 1.9.9's range, and standards peak memory is 0.6 MB higher with six new languages.
 - [KillerPDF v1.9.9](benchmarks/killerpdf-v1.9.9.md): release candidate alternating with 1.9.8, full corpus plus render timing. Same outcome as 1.9.8 on every input and identical pixels on every image; a recheck put Broad render time inside 1.9.8's range.
 - [KillerPDF v1.9.8](benchmarks/killerpdf-v1.9.8.md): release candidate alternating with 1.9.7, full corpus plus render timing. Same outcome as 1.9.7 on every input and identical pixels on every image.
 - [KillerPDF v1.9.7](benchmarks/killerpdf-v1.9.7.md): release candidate alternating with 1.9.6, full corpus plus render timing. Same outcome as 1.9.6 on every input; 6 of 817 images changed, all text drawn as fill plus a hairline outline, which now renders at its true weight.
